@@ -1,0 +1,9 @@
+build/
+.claude/
+REFACTORING_SUMMARY.txt
+COMPARISON.md
+ARCHITECTURE.md
+pocneural.c
+pocneural.h
+ocr-engine
+1_1.png
